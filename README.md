@@ -2,6 +2,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akshay-birla-03/segmentation-unet/blob/main/notebooks/Run_in_Colab.ipynb)
 
+![U-Net segmentation: input, ground-truth and predicted masks](docs/images/hero.png)
+
 A compact, fully-offline **U-Net** for **semantic segmentation** of defects /
 lesions in grayscale imagery, trained and evaluated on **CPU** in seconds.
 Given a noisy, textured image, the model predicts a **per-pixel binary mask**
